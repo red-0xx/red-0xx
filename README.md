@@ -1,6 +1,6 @@
 # [!?] [@red-0xx]
 
-**`code niche acc`**
+**`code hidden acc`**
 
 >xc 25 rd redox
    <p align="left">
